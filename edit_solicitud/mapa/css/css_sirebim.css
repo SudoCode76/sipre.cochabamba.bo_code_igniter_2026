@@ -1,0 +1,250 @@
+
+body {
+    font: 400 13px Lato, sans-serif;
+    line-height: 1.8;
+    color: #002f35;
+    background-color: #dcedc8
+}
+/*002f35*/
+.bg-grey {
+    background-color: #f6f6f6;
+}
+.logo-small {
+    color: #f4511e;
+    font-size: 50px;
+}
+.logo {
+    color: #f4511e;
+    font-size: 200px;
+}
+
+
+.container-fluid {
+    padding: 60px 50px;
+}
+
+
+.navbar {
+    margin-bottom: 0;    
+    background-color: #004a2f; /*#002f35;*/
+   /* z-index: 9999;*/
+    border: 0;
+    font-size: 13px !important;
+    line-height: 1.42857143 !important;
+    letter-spacing: 0px;
+    border-radius: 0;
+    font-family: Montserrat, sans-serif;
+}
+.navbar li a, .navbar .navbar-brand {
+    color: #9e9e9e !important;
+}
+.navbar-nav li a:hover, .navbar-nav li.active a {
+    color: #ff6337 !important;
+    background-color: #fff !important;
+}
+
+
+
+footer .glyphicon {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #f4511e;
+}
+
+/* BOTONES PERSONALIZADOS*/
+.btn-orange {
+    margin: 5px 0;
+    background-color: #f4511e;
+    color: #fff;
+}
+.btn-orange:hover {
+    border: 1px solid #002f35;
+    background-color: #fff !important;
+    color: #f4511e;
+}
+
+
+/* panel personalizado */
+
+.panel-aux {
+   /* border: 1px solid #002f35; */
+    border-radius:0 !important;
+    transition: box-shadow 0.5s;
+    margin: 5px 0px 0px 0px;
+    padding: 2px;
+    background-color: #ebebeb;
+}
+
+.panel-aux:hover {
+    box-shadow: 5px 0px 40px rgba(0,0,0, .2);
+}
+
+.panel-heading-aux {
+    color: #fff !important;
+    background-color: #ffa323 !important;
+    padding: 3px 0px 3px 5px;
+    border-bottom: 1px solid transparent;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.panel-heading-aux .titulo {
+    font-size: 16px;
+    color:#002f35;
+    font-weight: bolder
+}
+
+
+/* panel verde oscuro*/
+.panel-verde {
+    border: 1px solid #002f35; 
+    border-radius:0 !important;
+    transition: box-shadow 0.5s;
+    margin-top: 5px;    
+}
+
+.panel-verde:hover {
+    box-shadow: 5px 0px 40px rgba(0,0,0, .2);
+}
+
+.panel-heading-verde {
+    color: #fff !important;
+    background-color: #002f35 !important;
+    padding: 5px 3px;
+    border-bottom: 1px solid transparent;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.panel-heading-verde .titulo {
+    font-size: 18px;
+    font-weight: bolder;    
+}
+
+/*// panel default /**/
+.panel {
+    border: 1px solid #002f35; 
+    border-radius:0 !important;
+    transition: box-shadow 0.5s;
+    margin-top: 5px;    
+}
+
+.panel:hover {
+    box-shadow: 5px 0px 40px rgba(0,0,0, .2);
+}
+
+.panel-heading {
+    color: #fff !important;
+    background-color: #002f35 !important;
+    padding: 8px 5px;
+    border-bottom: 1px solid transparent;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.panel-heading .titulo {
+    font-size: 16px;
+    font-weight: bold;    
+}
+
+
+.panel-body{
+    margin-left: 3px;
+    margin-right: 3px;
+}
+.panel-footer {
+    background-color: #ebebeb !important;
+}
+.panel-footer h3 {
+    font-size: 32px;
+}
+.panel-footer h4 {
+    color: #aaa;
+    font-size: 14px;
+}
+.panel-footer .btn {
+    margin: 5px 0;
+    background-color: #f4511e;
+    color: #fff;
+}
+
+.panel-footer .btn:hover {
+    border: 1px solid #002f35;
+    background-color: #fff !important;
+    color: #f4511e;
+}
+
+
+.footer .glyphicon {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #f4511e;
+}
+
+.palette-Grey-300.bg {
+    background-color: #E0E0E0 !important;
+}
+
+.palette-Black .text{
+    color: #000000 !important;
+}
+
+.text {
+    font-size: 12px !important;
+    font-weight: bold;
+    font-family: "Montserrat Light", sans-serif !important;
+}
+
+.text01 {
+    font-size: 13px !important;
+    font-weight: bold;
+    font-family: "Montserrat Light", sans-serif !important;
+}
+
+.columns {   
+    padding-left: 0.5375rem;
+    padding-right: 0.5375rem;
+    padding-top: 0.6375rem;
+    padding-bottom: 0.6375rem;
+    margin-bottom: 5px;
+}
+
+/*  TABS - KARTIK*/
+.nav-tabs {
+    border-bottom: 2px solid #f4511e;
+}
+.nav-tabs > li {
+    float: left;
+    margin-bottom: -1px;  
+    /*background-color: #f4511e; */
+    color: #002f35;
+    font-size: 12px;
+}
+.nav-tabs > li > a {
+    margin-right: 2px;
+    line-height: 1.42857143;
+    border: 1px  solid transparent;
+    border-radius: 4px 4px 0 0;
+    color: #fff;
+    background-color: #f4511e;
+    border-bottom-color: transparent;
+}
+.nav-tabs > li > a:hover {   
+    border-color: #f4511e ; /*#ddd*/
+    color: #29434e;
+    border-bottom-color: transparent;
+}
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {  
+    color: #c68400;
+    background-color: #e0e0e0;
+    border-bottom-color: transparent;
+    cursor: default;
+}

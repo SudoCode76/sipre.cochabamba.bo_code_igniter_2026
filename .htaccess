@@ -1,0 +1,22 @@
+<IfModule mod_rewrite.c>
+   RewriteEngine On
+   RewriteCond %{REQUEST_FILENAME} !-f
+   RewriteCond %{REQUEST_FILENAME} !-d
+   RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+   ErrorDocument 404 /codeigniter/index.php
+</IfModule>
+php_value upload_max_filesize 40M
+php_value post_max_size 40M
+php_value max_execution_time 200
+php_value max_input_time 200
+
+#order deny,allow
+#deny from all
+#allow from 192.168.220.104
+#allow from 192.168.220.118
+php_value max_input_vars 6000
+php_value suhosin.get.max_vars 6000
+php_value suhosin.post.max_vars 6000
+php_value suhosin.request.max_vars 6000

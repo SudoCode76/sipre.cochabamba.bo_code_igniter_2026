@@ -1,0 +1,131 @@
+/** Patricia M. Pinto ***/
+/*body{
+    font-size: 7px;
+}*/
+/*.tittle_form{
+    margin: 5% 0px 0px 0px;
+    padding: 8% 0% 1% 0%;
+}
+.box_tittle{
+    width: 100%;
+    height: 150px;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+
+
+
+.logos{
+    width: 80%;
+    height: 100%;
+    height: 150px;
+}
+.top-divider{
+    width: 100%;
+    height: 9px;
+    background-color: #cac4b0;
+}
+.paper-background {
+    background-color: #f6f6f6;
+    font-size: 8px !important;
+     
+}
+.seccion-padding{
+    padding-top: 0.5%;
+
+}
+
+
+.font-doc{
+    font-family: georgia;
+    font-size: 14px;
+    text-align: left;
+    
+    
+}
+.bg-doc-foot{
+    background-color: skyblue;
+}
+
+.padding-left-right{ padding:0px 5%;}
+
+.divider-seccion{
+    width: 100%;
+    background-color: #cac4b0;     
+    text-align: center;
+}
+
+.divider-seccion-left{
+    width: 100%;
+    background-color: #cac4b0;     
+    text-align: left;
+}
+
+.text-divider{
+    padding-top: 4px;
+    z-index: 4;
+    color: black;
+    font-size: 14px;
+    opacity: 1;
+    font-weight: bold;
+}
+
+/*input[type=text], input[type=time], textarea{
+    font-size: 0.875em !important;
+}
+
+textarea{
+    font-size: 0.875em !important;
+}
+
+input[class=txt_doc], p[class=txt_doc]{
+border-top: none !important;
+border-left: none !important;
+border-right: none !important;
+border-bottom: solid black 1px;
+padding-top: 5%;
+background: #f6f6f6;
+box-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
+-webkit-box-shadow: 0px 0px 0px rgba(0, 0, 0, 0); 
+-moz-box-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
+text-align: center !important;
+font-size: 0.875em !important;
+}
+
+
+input[class=txt_doc]:focus {
+   border-top: none;
+border-left: none;
+border-right: none;
+border-bottom: solid black 1px;
+    background: #f6f6f6;
+box-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
+-webkit-box-shadow: 0px 0px 0px rgba(0, 0, 0, 0); 
+-moz-box-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
+text-align: center !important;
+color: black !important;
+    font-size:14px !important;
+    text-transform: uppercase;
+}
+.datos_principales{
+  color: #ffffff;
+  display: block;
+  height: 16px;
+  overflow: inherit;
+}
+
+ul li{
+    list-style-type: none;
+    padding: 2%;
+}
+a .miboton{
+    color: Teal !important;
+}
+*/
+label, input, select, textarea, #proyecto_responsable, #proyecto_solicitante{
+    color: black !important;
+    font-size:14px !important;
+    /*text-transform: uppercase;*/
+
+}

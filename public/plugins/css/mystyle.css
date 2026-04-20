@@ -1,0 +1,117 @@
+.panel {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#paper-bg {
+    background: #eee !important;
+    min-height: 1040px;
+    margin: 0 0 -35px;
+    padding: 0 15px 85px;
+    position: relative;
+    border-right: 1px solid #eee;
+}
+
+.box .box-body {
+    padding: 20px;
+    color: #45414a;
+    /* background: #fff; */
+}
+
+.top-bar {
+	background: #424242 !important;
+}
+
+.active{
+  background-color: #69c !important;
+}
+
+.menu .active > a {
+    color: #fefefe;
+    background: #69cf !important;
+
+}
+
+.to-right
+{
+    float: right !important;
+}
+
+.highcharts-credits {
+    display: none !important;
+}
+
+.center
+{
+    text-align: center !important;
+}
+
+.margin-bottom-20
+{
+    margin-bottom: 20px;
+}
+
+[data-whatintent="mouse"] *:focus {
+  outline: none;
+}
+.datos_principales{
+  color: #ffffff;
+  display: block;
+  height: 16px;
+  overflow: inherit;
+}
+.table{
+  border-spacing: 2px;
+    border-collapse: collapse;
+    
+}
+
+.table td    {padding: 0.9px;}
+.table tr    {padding: 0.9px;}
+.paginate_button {color:#000 !important;
+font-size: 14px  !important; 
+word-spacing: 5px !important;
+padding: 5px  !important;}
+.sorting{ color:#000 !important;
+    font-weight: bolder;
+font-size: 14px;}
+.paginate_button:active  {
+    background-color:#69c !important;
+    border: 1px solid black;
+    font-size: 12px  !important; 
+word-spacing: 5px !important;
+padding: 5px  !important;
+}
+.paginate_button:link {
+    color: black !important;
+    font-size: 14px  !important; 
+word-spacing: 5px !important;
+padding: 5px  !important;
+}
+.paginate_button:hover {
+    color: rgba(31, 156, 140,0.5) !important;
+    font-size: 14px  !important; 
+word-spacing: 5px !important;
+padding: 5px  !important;
+}
+.dataTables_info{
+    color:#000 !important;
+}
+.select2-selection__rendered{
+    color:#000 !important;
+}
+.select2-results__option select2-results__message{
+    color:#000 !important;
+}
+.select2-results__options{
+	color: black !important;
+}
+span .select2-results{
+    color: black !important;
+}
+.select2-dropdown{
+    color: black !important;
+}
+ul li .select2-results__option select2-results__option--highlighted{
+    color: black !important;
+}
