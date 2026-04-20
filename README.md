@@ -7,8 +7,8 @@ Este proyecto está desarrollado con **CodeIgniter 3** y listo para ejecutarse e
 ## 📦 1. Clonar el repositorio
 
 ```bash
-git clone TU_URL_DEL_REPO
-cd nombre-del-proyecto
+git clone git@github.com:alcaldiacochabamba/sipre.cochabamba.bo_code_igniter_2026.git
+cd sipre.cochabamba.bo_code_igniter_2026
 ```
 
 ---
