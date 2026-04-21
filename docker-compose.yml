@@ -1,0 +1,40 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sipre-app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      CI_ENV: development
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:13
+    container_name: sipre-postgres
+    environment:
+      POSTGRES_DB: sipre
+      POSTGRES_USER: sipre
+      POSTGRES_PASSWORD: sipre123
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sipre-202604201330_pg_backup.dmp:/backups/sipre-202604201330_pg_backup.dmp:ro
+      - ./docker/postgres/initdb/01-restore.sh:/docker-entrypoint-initdb.d/01-restore.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
